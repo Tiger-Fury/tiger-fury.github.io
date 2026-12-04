@@ -63,3 +63,5 @@ Category pages: `/game-fixes/` and `/mod-tools/`. Game collections use the share
 Homepage Game Fixes and Controller Support highlights show the two newest game-specific stable releases from releases.json. New games and updates can replace older highlights on refresh; equal dates sort A–Z. Full category pages retain A–Z ordering.
 
 Release targets may specify additionalPrefixes for optional ZIP add-ons. Add-ons are taken only from a release containing a matching primary game asset, so an add-on-only release cannot displace the game’s latest fix. Torrente 3 uses this for its optional Spanish language conversion.
+
+Games may declare additionalCategories alongside their primary category. All tags appear on the game card and detail page; homepage and Game Fixes membership use the shared gameCategories helper. Torrente 3 appears under controller support and Windows compatibility without duplicating its catalogue entry or downloads.

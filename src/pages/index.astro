@@ -4,14 +4,15 @@ import {modTools as unsortedModTools} from '../data/mod-tools';
 import Layout from '../layouts/Layout.astro';
 import GameCard from '../components/GameCard.astro';
 import {games} from '../data/games';
+import {gameCategories} from '../data/game-categories';
 import snapshot from '../data/releases.json';
 import {newestHighlights} from '../../scripts/homepage-highlights.mjs';
 import latestVideos from '../data/latest-videos.json';
 import VideoCard from '../components/VideoCard.astro';
 const base=import.meta.env.BASE_URL;
 const alphabetical=(a: typeof games[number],b: typeof games[number])=>a.title.localeCompare(b.title,'en',{sensitivity:'base',numeric:true});
-const gameFixes=games.filter(game=>game.category==='Windows compatibility').sort(alphabetical);
-const controllerGames=games.filter(game=>game.category==='Controller support').sort(alphabetical);
+const gameFixes=games.filter(game=>gameCategories(game).includes('Windows compatibility')).sort(alphabetical);
+const controllerGames=games.filter(game=>gameCategories(game).includes('Controller support')).sort(alphabetical);
 const modTools=[...unsortedModTools].sort((a,b)=>a.title.localeCompare(b.title,'en',{sensitivity:'base',numeric:true}));
 ---
 <Layout>
