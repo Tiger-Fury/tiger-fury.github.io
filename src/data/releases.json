@@ -2,6 +2,27 @@
   "checkedAt": "2026-12-04",
   "releases": [
     {
+      "repo": "RetroInput-Public",
+      "tag": "torrente3-v1.1.0",
+      "title": "Torrente 3 - RetroInput v1.1.0 Fix Pack and Optional Spanish",
+      "publishedAt": "2026-12-04T10:28:14Z",
+      "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/tag/torrente3-v1.1.0",
+      "assets": [
+        {
+          "name": "RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip",
+          "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/download/torrente3-v1.1.0/RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/download/torrente3-v1.1.0/SHA256SUMS.txt"
+        },
+        {
+          "name": "Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip",
+          "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/download/torrente3-v1.1.0/Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip"
+        }
+      ]
+    },
+    {
       "repo": "Wildlands-Startup-Fix",
       "tag": "v1.0.0",
       "title": "Wildlands Startup Fix v1.0.0",
@@ -132,27 +153,6 @@
         {
           "name": "CSI.Original-800x600.AiO.zip",
           "url": "https://github.com/Tiger-Fury/Crime-Scene-Investigation---CSI-AiO-Fix/releases/download/csi/CSI.Original-800x600.AiO.zip"
-        }
-      ]
-    },
-    {
-      "repo": "RetroInput-Public",
-      "tag": "v1.0.1",
-      "title": "RetroInput v1.0.1 - Controller artwork switching fix",
-      "publishedAt": "2026-10-22T20:35:13Z",
-      "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/tag/v1.0.1",
-      "assets": [
-        {
-          "name": "RetroInput-The-Suffering-Ties-That-Bind-v1.0.1-Win32.zip",
-          "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/download/v1.0.1/RetroInput-The-Suffering-Ties-That-Bind-v1.0.1-Win32.zip"
-        },
-        {
-          "name": "RetroInput-The-Suffering-v1.0.1-Win32.zip",
-          "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/download/v1.0.1/RetroInput-The-Suffering-v1.0.1-Win32.zip"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/download/v1.0.1/SHA256SUMS.txt"
         }
       ]
     }
@@ -295,6 +295,23 @@
         {
           "name": "Wildlands-Startup-Fix-v1.0.0.zip",
           "url": "https://github.com/Tiger-Fury/Wildlands-Startup-Fix/releases/download/v1.0.0/Wildlands-Startup-Fix-v1.0.0.zip"
+        }
+      ]
+    },
+    "torrente-3": {
+      "repo": "RetroInput-Public",
+      "tag": "torrente3-v1.1.0",
+      "title": "Torrente 3 - RetroInput v1.1.0 Fix Pack and Optional Spanish",
+      "publishedAt": "2026-12-04T10:28:14Z",
+      "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/tag/torrente3-v1.1.0",
+      "assets": [
+        {
+          "name": "RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip",
+          "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/download/torrente3-v1.1.0/RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip"
+        },
+        {
+          "name": "Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip",
+          "url": "https://github.com/Tiger-Fury/RetroInput-Public/releases/download/torrente3-v1.1.0/Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip"
         }
       ]
     }

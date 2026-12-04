@@ -7,7 +7,11 @@ export function normalizeRelease(repo,r,assets=r.assets) {
 export function selectGameRelease(target,releases) {
  for(const r of stableReleases(releases)) {
   const assets=r.assets.filter(a=>{const name=a.name.toLowerCase();return target.prefix ? name===target.dll || (name.startsWith(target.prefix)&&name.endsWith('.zip')) : name.endsWith('.zip');});
-  if(assets.length)return normalizeRelease(target.repo,r,assets);
+  if(assets.length){
+   // Optional add-ons belong only to the same release as a matching primary package.
+   const selected=r.assets.filter(a=>assets.includes(a)||(a.name.toLowerCase().endsWith('.zip')&&(target.additionalPrefixes??[]).some(prefix=>a.name.toLowerCase().startsWith(prefix))));
+   return normalizeRelease(target.repo,r,selected);
+  }
  }
  throw new Error(`No stable download found for ${target.slug}; existing snapshot preserved.`);
 }

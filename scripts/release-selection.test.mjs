@@ -23,3 +23,13 @@ test('history is paginated beyond 100 releases',async()=>{
  const calls=[];const all=await fetchAllReleases('repo',async(_,page)=>{calls.push(page);return page===1?Array(100).fill({}):[release('older','2026-01-01',[])]});
  assert.deepEqual(calls,[1,2]);assert.equal(all.length,101);
 });
+
+test('Torrente add-on accompanies its primary package without selecting other games or add-on-only releases',()=>{
+ const target=targets.find(t=>t.slug==='torrente-3');
+ const history=[release('language-only','2026-12-05',['Torrente-3-Spanish-Language-Pack-v0.2.zip']),release('torrente','2026-12-04',['RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip','Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip','SufferingXInput.dll','SHA256SUMS.txt'])];
+ const selected=selectGameRelease(target,history);
+ assert.equal(selected.tag,'torrente');
+ assert.deepEqual(selected.assets.map(a=>a.name),['RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip','Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip']);
+ assert.equal(selectGameRelease(target,[release('adapter','2026-12-06',['Torrente3Input.asi'])]).assets[0].name,'Torrente3Input.asi');
+ assert.equal(selectGameRelease(target,[release('plain','2026-12-04',['RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip'])]).assets.length,1);
+});

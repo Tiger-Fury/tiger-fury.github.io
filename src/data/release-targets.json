@@ -34,5 +34,14 @@
   {
     "slug": "ghost-recon-wildlands",
     "repo": "Wildlands-Startup-Fix"
+  },
+  {
+    "slug": "torrente-3",
+    "repo": "RetroInput-Public",
+    "prefix": "retroinput-torrente-3-v",
+    "dll": "torrente3input.asi",
+    "additionalPrefixes": [
+      "torrente-3-spanish-language-pack-"
+    ]
   }
 ]

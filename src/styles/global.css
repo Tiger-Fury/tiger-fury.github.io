@@ -47,3 +47,5 @@
 .csi3{background:linear-gradient(0deg,#020a13d9,#020a1355),url('../../public/images/csi3.png') center/cover}.csi3 .art-title{color:#e1f6ff;font-size:27px;letter-spacing:2px}.csi3 .art-grid{display:none}
 
 .wildlands{background:linear-gradient(0deg,#020a13dc,#020a1333),url('../../public/images/wildlands.jpg') center/cover}.wildlands .art-title{color:#e1f6ff;font-size:29px;letter-spacing:2px}.wildlands .art-grid{display:none}.game-install-path{overflow-wrap:anywhere;font-family:monospace;font-size:13px}
+
+.torrente3{background:linear-gradient(0deg,#020a13d9,#020a1333),url('../../public/images/torrente3.jpg') 50% 55%/cover}.torrente3 .art-title{color:#fff2c1;font-size:29px;letter-spacing:2px}.torrente3 .art-grid{display:none}

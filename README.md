@@ -61,3 +61,5 @@ Mod tools are listed separately in `src/data/mod-tools.ts`, with home cards and 
 Category pages: `/game-fixes/` and `/mod-tools/`. Game collections use the shared searchable GameCollection component and sort A–Z. The homepage shows up to two entries per category; full collections grow automatically from the existing catalogue data. Controller support links directly to the existing `/retroinput/` project page.
 
 Homepage Game Fixes and Controller Support highlights show the two newest game-specific stable releases from releases.json. New games and updates can replace older highlights on refresh; equal dates sort A–Z. Full category pages retain A–Z ordering.
+
+Release targets may specify additionalPrefixes for optional ZIP add-ons. Add-ons are taken only from a release containing a matching primary game asset, so an add-on-only release cannot displace the game’s latest fix. Torrente 3 uses this for its optional Spanish language conversion.
