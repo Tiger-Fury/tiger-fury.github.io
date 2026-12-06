@@ -51,3 +51,5 @@
 .torrente3{background:linear-gradient(0deg,#020a13d9,#020a1333),url('../../public/images/torrente3.jpg') 50% 55%/cover}.torrente3 .art-title{color:#fff2c1;font-size:29px;letter-spacing:2px}.torrente3 .art-grid{display:none}
 
 .card-badges{display:flex;flex-wrap:wrap;gap:6px;position:relative;top:-11px;margin-bottom:0}.card-badges .badge{position:static}.compact .card-badges{top:0;margin-bottom:9px}.compact .card-badges .badge{margin-bottom:0}
+
+.hello-neighbor{background:linear-gradient(0deg,#020a13d9,#020a1344),url('../../public/images/hello-neighbor.webp') center/cover}.hello-neighbor .art-title{color:#fff6db;font-size:34px;letter-spacing:2px}.hello-neighbor .art-grid{display:none}

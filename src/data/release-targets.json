@@ -43,5 +43,9 @@
     "additionalPrefixes": [
       "torrente-3-spanish-language-pack-"
     ]
+  },
+  {
+    "slug": "hello-neighbor",
+    "repo": "Hello-Neighbor-OpenSSL-Fix"
   }
 ]
