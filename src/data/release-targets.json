@@ -47,5 +47,9 @@
   {
     "slug": "hello-neighbor",
     "repo": "Hello-Neighbor-OpenSSL-Fix"
+  },
+  {
+    "slug": "world-snooker-championship-2005",
+    "repo": "WSC2005-Widescreen-Fix"
   }
 ]

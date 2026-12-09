@@ -53,3 +53,5 @@
 .card-badges{display:flex;flex-wrap:wrap;gap:6px;position:relative;top:-11px;margin-bottom:0}.card-badges .badge{position:static}.compact .card-badges{top:0;margin-bottom:9px}.compact .card-badges .badge{margin-bottom:0}
 
 .hello-neighbor{background:linear-gradient(0deg,#020a13d9,#020a1344),url('../../public/images/hello-neighbor.webp') center/cover}.hello-neighbor .art-title{color:#fff6db;font-size:34px;letter-spacing:2px}.hello-neighbor .art-grid{display:none}
+
+.wsc2005{background:linear-gradient(0deg,#020a13d9,#020a1344),url('../../public/images/wsc2005.png') center/cover}.wsc2005 .art-title{color:#e1f6ff;font-size:25px;letter-spacing:1px}.wsc2005 .art-grid{display:none}

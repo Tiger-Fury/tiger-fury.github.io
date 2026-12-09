@@ -2,6 +2,23 @@
   "checkedAt": "2026-12-09",
   "releases": [
     {
+      "repo": "WSC2005-Widescreen-Fix",
+      "tag": "v1.0.0",
+      "title": "WSC2005 Widescreen Fix v1.0.0",
+      "publishedAt": "2026-12-09T12:47:25Z",
+      "url": "https://github.com/Tiger-Fury/WSC2005-Widescreen-Fix/releases/tag/v1.0.0",
+      "assets": [
+        {
+          "name": "WSC2005-Widescreen-v1.0.0.sha256.txt",
+          "url": "https://github.com/Tiger-Fury/WSC2005-Widescreen-Fix/releases/download/v1.0.0/WSC2005-Widescreen-v1.0.0.sha256.txt"
+        },
+        {
+          "name": "WSC2005-Widescreen-v1.0.0.zip",
+          "url": "https://github.com/Tiger-Fury/WSC2005-Widescreen-Fix/releases/download/v1.0.0/WSC2005-Widescreen-v1.0.0.zip"
+        }
+      ]
+    },
+    {
       "repo": "Hello-Neighbor-OpenSSL-Fix",
       "tag": "v0.1.0",
       "title": "Hello Neighbor OpenSSL Fix v0.1.0",
@@ -342,6 +359,19 @@
         {
           "name": "Hello-Neighbor-OpenSSL-Fix-v0.1.0.zip",
           "url": "https://github.com/Tiger-Fury/Hello-Neighbor-OpenSSL-Fix/releases/download/v0.1.0/Hello-Neighbor-OpenSSL-Fix-v0.1.0.zip"
+        }
+      ]
+    },
+    "world-snooker-championship-2005": {
+      "repo": "WSC2005-Widescreen-Fix",
+      "tag": "v1.0.0",
+      "title": "WSC2005 Widescreen Fix v1.0.0",
+      "publishedAt": "2026-12-09T12:47:25Z",
+      "url": "https://github.com/Tiger-Fury/WSC2005-Widescreen-Fix/releases/tag/v1.0.0",
+      "assets": [
+        {
+          "name": "WSC2005-Widescreen-v1.0.0.zip",
+          "url": "https://github.com/Tiger-Fury/WSC2005-Widescreen-Fix/releases/download/v1.0.0/WSC2005-Widescreen-v1.0.0.zip"
         }
       ]
     }
