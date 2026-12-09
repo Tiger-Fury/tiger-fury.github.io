@@ -1,5 +1,11 @@
 [
   {
+    "id": "IClokLl8Q9M",
+    "title": "World Championship Snooker 2004 | Full match playthrough | 1440p 60FPS #snooker2026",
+    "publishedAt": "2026-12-09T12:00:13Z",
+    "games": []
+  },
+  {
     "id": "WU_zxlCTwwU",
     "title": "Gears of War 4 | Full game playthrough | 1440p 60FPS #gearsofwar4",
     "publishedAt": "2026-12-08T12:00:14Z",
@@ -33,14 +39,5 @@
     "title": "World Championship Snooker 2002 | Full Match playthrough | 1440p 60FPS #snooker",
     "publishedAt": "2026-12-05T12:00:10Z",
     "games": []
-  },
-  {
-    "id": "6-depFyWzjE",
-    "title": "Torrente 3: The Protector | RetroInput & Windows 11 AIO Fix #torrente3",
-    "publishedAt": "2026-12-04T14:52:21Z",
-    "type": "controller",
-    "games": [
-      "torrente-3"
-    ]
   }
 ]
