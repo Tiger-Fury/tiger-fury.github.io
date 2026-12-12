@@ -2,6 +2,19 @@
   "checkedAt": "2026-12-12",
   "releases": [
     {
+      "repo": "Splinter-Cell-Conviction-System-Detection-Fix",
+      "tag": "v1.0.0",
+      "title": "Splinter Cell Conviction System Detection Fix v1.0.0",
+      "publishedAt": "2026-12-12T19:31:37Z",
+      "url": "https://github.com/Tiger-Fury/Splinter-Cell-Conviction-System-Detection-Fix/releases/tag/v1.0.0",
+      "assets": [
+        {
+          "name": "Splinter-Cell-Conviction-System-Detection-Fix-v1.0.0.zip",
+          "url": "https://github.com/Tiger-Fury/Splinter-Cell-Conviction-System-Detection-Fix/releases/download/v1.0.0/Splinter-Cell-Conviction-System-Detection-Fix-v1.0.0.zip"
+        }
+      ]
+    },
+    {
       "repo": "WSC2005-Widescreen-Fix",
       "tag": "v1.0.0",
       "title": "WSC2005 Widescreen Fix v1.0.0",
@@ -372,6 +385,19 @@
         {
           "name": "WSC2005-Widescreen-v1.0.0.zip",
           "url": "https://github.com/Tiger-Fury/WSC2005-Widescreen-Fix/releases/download/v1.0.0/WSC2005-Widescreen-v1.0.0.zip"
+        }
+      ]
+    },
+    "splinter-cell-conviction": {
+      "repo": "Splinter-Cell-Conviction-System-Detection-Fix",
+      "tag": "v1.0.0",
+      "title": "Splinter Cell Conviction System Detection Fix v1.0.0",
+      "publishedAt": "2026-12-12T19:31:37Z",
+      "url": "https://github.com/Tiger-Fury/Splinter-Cell-Conviction-System-Detection-Fix/releases/tag/v1.0.0",
+      "assets": [
+        {
+          "name": "Splinter-Cell-Conviction-System-Detection-Fix-v1.0.0.zip",
+          "url": "https://github.com/Tiger-Fury/Splinter-Cell-Conviction-System-Detection-Fix/releases/download/v1.0.0/Splinter-Cell-Conviction-System-Detection-Fix-v1.0.0.zip"
         }
       ]
     }

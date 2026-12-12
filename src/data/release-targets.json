@@ -51,5 +51,9 @@
   {
     "slug": "world-snooker-championship-2005",
     "repo": "WSC2005-Widescreen-Fix"
+  },
+  {
+    "slug": "splinter-cell-conviction",
+    "repo": "Splinter-Cell-Conviction-System-Detection-Fix"
   }
 ]
