@@ -42,7 +42,8 @@
     "dll": "torrente3input.asi",
     "additionalPrefixes": [
       "torrente-3-spanish-language-pack-"
-    ]
+    ],
+    "additionalFallbackTag": "torrente3-v1.1.0"
   },
   {
     "slug": "hello-neighbor",

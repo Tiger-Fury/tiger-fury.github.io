@@ -33,3 +33,21 @@ test('Torrente add-on accompanies its primary package without selecting other ga
  assert.equal(selectGameRelease(target,[release('adapter','2026-12-06',['Torrente3Input.asi'])]).assets[0].name,'Torrente3Input.asi');
  assert.equal(selectGameRelease(target,[release('plain','2026-12-04',['RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip'])]).assets.length,1);
 });
+
+test('Torrente retains explicitly pinned compatible Spanish add-on when the primary fix updates',()=>{
+ const target=targets.find(t=>t.slug==='torrente-3');
+ const history=[
+  release('torrente3-v1.1.1','2026-12-29',['RetroInput-Torrente-3-v1.1.1-Fix-Pack-Win32.zip','SHA256SUMS.txt','SufferingXInput.dll']),
+  release('torrente3-v1.1.0','2026-12-04',['RetroInput-Torrente-3-v1.1.0-Fix-Pack-Win32.zip','Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip','SHA256SUMS.txt']),
+  release('other','2026-12-20',['Torrente-3-Spanish-Language-Pack-v0.9.zip'])
+ ];
+ const chosen=selectGameRelease(target,history);
+ assert.equal(chosen.tag,'torrente3-v1.1.1');
+ assert.deepEqual(chosen.assets.map(a=>a.name),['RetroInput-Torrente-3-v1.1.1-Fix-Pack-Win32.zip','Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip']);
+ assert.equal(chosen.assets[1].url,'https://github.com/example/Torrente-3-Spanish-Language-Pack-v0.1-Test1.zip');
+ const newestWithAddon=release('torrente3-v1.2.0','2027-01-01',['RetroInput-Torrente-3-v1.2.0-Fix-Pack-Win32.zip','Torrente-3-Spanish-Language-Pack-v0.2.zip']);
+ assert.deepEqual(selectGameRelease(target,[newestWithAddon,...history]).assets.map(a=>a.name),newestWithAddon.assets.map(a=>a.name));
+ const noFallback={...target,additionalFallbackTag:undefined};
+ assert.equal(selectGameRelease(noFallback,history).assets.length,1);
+ assert.equal(selectGameRelease(target,[history[0],{...history[1],draft:true}]).assets.length,1);
+});
